@@ -1,0 +1,13 @@
+﻿.vscode/
+
+__pycache__/
+*.py[cod]
+*.class
+
+.venv/
+env/
+venv/
+
+.ipynb_checkpoints/
+
+.env
